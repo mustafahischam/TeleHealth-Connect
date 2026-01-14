@@ -168,15 +168,14 @@ We welcome contributions from healthcare professionals, developers, and security
 
 <div align="center">
 
-## 🎉 Built with ❤️ by Mustafa Hischam
+## 🎉 Built with ❤️ by mustafa hisham
 
 *Empowering healthcare through innovative technology*
 
-### 📞 Contact & Support
+### 📞 Contact
 
 - **Email**: mustafahisham1998@gmail.com
 - **Website**: [www.telehealthconnect.com](https://telehealthconnect.com)
-- **Support**: [support.telehealthconnect.com](https://support.telehealthconnect.com)
 - **GitHub**: [mustafahischam](https://github.com/mustafahischam)
 
 <div align="center">
