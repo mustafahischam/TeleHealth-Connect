@@ -174,7 +174,7 @@ We welcome contributions from healthcare professionals, developers, and security
 
 ### 📞 Contact & Support
 
-- **Email**: mustafahischam@telehealthconnect.com
+- **Email**: mustafahisham1998@gmail.com
 - **Website**: [www.telehealthconnect.com](https://telehealthconnect.com)
 - **Support**: [support.telehealthconnect.com](https://support.telehealthconnect.com)
 - **GitHub**: [mustafahischam](https://github.com/mustafahischam)
